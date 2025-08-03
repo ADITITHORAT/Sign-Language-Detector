@@ -53,17 +53,21 @@ Install all required packages using:
 ```bash
 pip install -r requirements.txt
 ```
-## 🌀 Project Flow: From Image Input to Predicted Label
+### 🔁 Project Workflow
+
+```
 Image (from Dataset or Webcam)
-↓
-OpenCV Preprocessing
-(Resize → Normalize)
-↓
-CNN Model Inference
-(Conv → Pool → Flatten → Dense)
-↓
-Softmax Probabilities
-↓
-Argmax → A–Z Output
-↓
-Display/Use Prediction
+        ↓
+  OpenCV Preprocessing
+   (Resize → Normalize)
+        ↓
+   CNN Model Inference
+ (Conv → Pool → Flatten → Dense)
+        ↓
+   Softmax Probabilities
+        ↓
+ Argmax → A–Z Predicted Output
+        ↓
+   Display / Use Prediction
+```
+
